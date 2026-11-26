@@ -133,6 +133,35 @@
       font-size: 1.15rem;
     }
 
+    .project-two {
+      margin-top: 56px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-two h2 {
+      margin: 10px 0 24px;
+      font-size: clamp(1.7rem, 4vw, 2.3rem);
+    }
+
+    .flyer-preview {
+      display: grid;
+      margin: 0 0 36px;
+      padding: 28px;
+      place-items: center;
+      border: 1px dashed var(--blush);
+      border-radius: 14px;
+      background: var(--cream);
+    }
+
+    .flyer-preview img {
+      display: block;
+      width: 100%;
+      max-width: 700px;
+      height: auto;
+      border-radius: 8px;
+    }
+
     footer {
       padding: 24px 0;
       border-top: 1px solid var(--border);
@@ -224,6 +253,41 @@
           Completed academic project as part of the Upskillist Diploma in Graphic Design, demonstrating practical application of foundational print design and desktop publishing skills.
         </p>
       </article>
+    </section>
+
+    <section class="project-two" aria-labelledby="flyer-title">
+      <span class="eyebrow">Project 02 — Promotional Flyer</span>
+      <h2 id="flyer-title">Fred's Coffee Promotional Flyer</h2>
+
+      <figure class="flyer-preview" aria-label="Fred's Coffee promotional flyer design">
+        <img
+          src="../assets/freds-coffee-promotional-flyer.svg"
+          alt="Fred's Coffee promotional flyer featuring the coffee shop's products, breakfast offerings and contact details"
+          loading="lazy"
+        >
+      </figure>
+
+      <section class="details" aria-label="Promotional flyer project information">
+        <article class="detail">
+          <h2>Project Overview</h2>
+          <p>A promotional flyer designed for Fred's Coffee to showcase its neighbourhood coffee-shop identity, products, breakfast offerings and customer experience.</p>
+        </article>
+
+        <article class="detail">
+          <h2>Design Focus</h2>
+          <p>Visual hierarchy, typography, image selection, colour coordination, layout composition, spacing and print design principles.</p>
+        </article>
+
+        <article class="detail">
+          <h2>Deliverable</h2>
+          <p>A single-page promotional flyer designed in Adobe Illustrator, incorporating high-quality coffee imagery, brand identity, promotional information and business contact details.</p>
+        </article>
+
+        <article class="detail">
+          <h2>Project Status</h2>
+          <p>Completed graphic design project demonstrating practical application of print design principles, typography, image placement and professional promotional layout.</p>
+        </article>
+      </section>
     </section>
   </main>
 
