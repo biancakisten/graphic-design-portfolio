@@ -92,76 +92,6 @@
 
     main { padding: 38px 0 70px; }
 
-    .preview {
-      display: grid;
-      min-height: 260px;
-      margin: 0 0 36px;
-      padding: 28px;
-      place-items: center;
-      border: 1px dashed var(--blush);
-      border-radius: 14px;
-      background: var(--cream);
-      text-align: center;
-    }
-
-    .preview strong {
-      display: block;
-      color: var(--burgundy);
-      font-size: 1.2rem;
-    }
-
-    .preview p {
-      max-width: 430px;
-      color: var(--muted);
-    }
-
-    .details {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .detail {
-      padding: 22px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--cream);
-    }
-
-    .detail h2 {
-      margin-top: 0;
-      font-size: 1.15rem;
-    }
-
-    .project-two {
-      margin-top: 56px;
-      padding-top: 40px;
-      border-top: 1px solid var(--border);
-    }
-
-    .project-two h2 {
-      margin: 10px 0 24px;
-      font-size: clamp(1.7rem, 4vw, 2.3rem);
-    }
-
-    .flyer-preview {
-      display: grid;
-      margin: 0 0 36px;
-      padding: 28px;
-      place-items: center;
-      border: 1px dashed var(--blush);
-      border-radius: 14px;
-      background: var(--cream);
-    }
-
-    .flyer-preview img {
-      display: block;
-      width: 100%;
-      max-width: 700px;
-      height: auto;
-      border-radius: 8px;
-    }
-
     footer {
       padding: 24px 0;
       border-top: 1px solid var(--border);
@@ -170,10 +100,10 @@
     }
 
     @media (max-width: 600px) {
-      .details { grid-template-columns: 1fr; }
-      .hero { padding: 52px 0 36px; }
     }
   </style>
+  <link rel="stylesheet" href="project-carousel.css">
+  <script src="project-carousel.js" defer></script>
 </head>
 <body>
   <header>
@@ -194,100 +124,34 @@
   </section>
 
   <main class="container">
-    
-
-<section class="preview" aria-label="Fred's Coffee brochure design">
-  <div style="display:grid;gap:24px;">
-    <img
-      src="../assets/freds-coffee-brochure-source-1.jpg"
-      alt="Page 1 of the Fred's Coffee brochure, featuring coffee beans, a moka pot and the headline Sip Your Way to a Better Day"
-      style="display:block;width:100%;max-width:700px;height:auto;margin:auto;border-radius:8px;"
-    >
-
-    <img
-      src="../assets/freds-coffee-brochure-source-2.jpg"
-      alt="Page 2 of the Fred's Coffee brochure, titled More than just a Pick-Me-Up, with coffee information and imagery"
-      style="display:block;width:100%;max-width:700px;height:auto;margin:auto;border-radius:8px;"
-      loading="lazy"
-    >
-
-    <img
-      src="../assets/freds-coffee-brochure-source-3.jpg"
-      alt="Page 3 of the Fred's Coffee brochure, sharing facts about coffee"
-      style="display:block;width:100%;max-width:700px;height:auto;margin:auto;border-radius:8px;"
-      loading="lazy"
-    >
-
-    <img
-      src="../assets/freds-coffee-brochure-source-4.jpg"
-      alt="Page 4 of the Fred's Coffee brochure, featuring coffee imagery and the business contact details"
-      style="display:block;width:100%;max-width:700px;height:auto;margin:auto;border-radius:8px;"
-      loading="lazy"
-    >
-  </div>
-</section>
-
-    <section class="details">
-      <article class="detail">
-        <h2>Project overview</h2>
-        <p>
-          A multi-page promotional brochure created as part of the Upskillist Diploma in Graphic Design. This project demonstrates the application of print design and layout principles to create an engaging, structured and visually cohesive publication.
-        </p>
-      </article>
-
-      <article class="detail">
-        <h2>Design focus</h2>
-        <p>
-          Editorial layout, page composition, typography, visual hierarchy, image placement, spacing, consistency and print design principles.
-        </p>
-      </article>
-
-      <article class="detail">
-        <h2>Deliverable</h2>
-        <p>A multi-page promotional brochure designed in Adobe InDesign, incorporating structured layouts, typography and visual elements to communicate information effectively.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Project status</h2>
-        <p>
-          Completed academic project as part of the Upskillist Diploma in Graphic Design, demonstrating practical application of foundational print design and desktop publishing skills.
-        </p>
-      </article>
-    </section>
-
-    <section class="project-two" aria-labelledby="flyer-title">
-      <span class="eyebrow">Project 02 — Promotional Flyer</span>
-      <h2 id="flyer-title">Fred's Coffee Promotional Flyer</h2>
-
-      <figure class="flyer-preview" aria-label="Fred's Coffee promotional flyer design">
-        <img
-          src="../assets/freds-coffee-promotional-flyer-pdf-render.png"
-          alt="Fred's Coffee promotional flyer with coffee imagery, product and breakfast information, logo, opening hours and business contact details"
-          loading="lazy"
-        >
-      </figure>
-
-      <section class="details" aria-label="Promotional flyer project information">
-        <article class="detail">
-          <h2>Project Overview</h2>
-          <p>A promotional flyer designed for Fred's Coffee to showcase its neighbourhood coffee-shop identity, products, breakfast offerings and customer experience.</p>
-        </article>
-
-        <article class="detail">
-          <h2>Design Focus</h2>
-          <p>Visual hierarchy, typography, image selection, colour coordination, layout composition, spacing and print design principles.</p>
-        </article>
-
-        <article class="detail">
-          <h2>Deliverable</h2>
-          <p>A single-page promotional flyer designed in Adobe Illustrator, incorporating high-quality coffee imagery, brand identity, promotional information and business contact details.</p>
-        </article>
-
-        <article class="detail">
-          <h2>Project Status</h2>
-          <p>Completed graphic design project demonstrating practical application of print design principles, typography, image placement and professional promotional layout.</p>
-        </article>
-      </section>
+    <section class="project-carousel" data-project-carousel aria-label="Print design projects">
+      <div class="carousel-viewport" tabindex="0" aria-label="Print projects. Use the arrow keys to change projects.">
+        <div class="carousel-track">
+          <article class="project-slide">
+            <h2>Fred's Coffee Brochure</h2>
+            <figure class="project-artwork project-artwork--pages" aria-label="Four pages of the Fred's Coffee brochure">
+              <img src="../assets/freds-coffee-brochure-source-1.jpg" alt="Brochure cover with coffee beans, a moka pot and the headline Sip Your Way to a Better Day">
+              <img src="../assets/freds-coffee-brochure-source-2.jpg" alt="Brochure page titled More than just a Pick-Me-Up, with coffee information and imagery" loading="lazy">
+              <img src="../assets/freds-coffee-brochure-source-3.jpg" alt="Brochure page sharing facts about coffee" loading="lazy">
+              <img src="../assets/freds-coffee-brochure-source-4.jpg" alt="Brochure page with coffee imagery and business contact details" loading="lazy">
+            </figure>
+            <p class="project-description">A four-page Fred's Coffee brochure pairing product photography with clear editorial layouts and promotional messaging.</p>
+          </article>
+          <article class="project-slide">
+            <h2>Fred's Coffee Promotional Flyer</h2>
+            <figure class="project-artwork" aria-label="Fred's Coffee promotional flyer design">
+              <img src="../assets/freds-coffee-promotional-flyer-pdf-render.png" alt="Promotional flyer with coffee imagery, product and breakfast information, opening hours and business contact details" loading="lazy">
+            </figure>
+            <p class="project-description">A single-page flyer bringing together Fred's Coffee products, breakfast offers, opening hours and contact details in a compact promotional layout.</p>
+          </article>
+        </div>
+      </div>
+      <div class="carousel-navigation" aria-label="Project navigation">
+        <button class="carousel-arrow" type="button" data-previous aria-label="Previous project">‹</button>
+        <span class="carousel-count" data-count aria-live="polite">01 / 02</span>
+        <button class="carousel-arrow" type="button" data-next aria-label="Next project">›</button>
+      </div>
+      <div class="carousel-dots" data-dots role="group" aria-label="Choose a print design project"></div>
     </section>
   </main>
 

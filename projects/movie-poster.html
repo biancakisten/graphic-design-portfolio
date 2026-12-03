@@ -92,47 +92,6 @@
 
     main { padding: 38px 0 70px; }
 
-    .preview {
-      display: grid;
-      min-height: 300px;
-      margin-bottom: 36px;
-      padding: 28px;
-      place-items: center;
-      border: 1px dashed var(--blush);
-      border-radius: 14px;
-      background: var(--cream);
-      text-align: center;
-    }
-
-    .preview strong {
-      display: block;
-      color: var(--burgundy);
-      font-size: 1.2rem;
-    }
-
-    .preview p {
-      max-width: 430px;
-      color: var(--muted);
-    }
-
-    .details {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .detail {
-      padding: 22px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--cream);
-    }
-
-    .detail h2 {
-      margin-top: 0;
-      font-size: 1.15rem;
-    }
-
     footer {
       padding: 24px 0;
       border-top: 1px solid var(--border);
@@ -140,11 +99,9 @@
       font-size: 0.9rem;
     }
 
-    @media (max-width: 600px) {
-      .details { grid-template-columns: 1fr; }
-      .hero { padding: 52px 0 36px; }
-    }
   </style>
+  <link rel="stylesheet" href="project-carousel.css">
+  <script src="project-carousel.js" defer></script>
 </head>
 <body>
   <header>
@@ -165,44 +122,24 @@
   </section>
 
   <main class="container">
-    
-<section class="preview" aria-label="The Archive 2 movie poster">
-  <img
-    src="../assets/the-archive-poster-from-pdf-300dpi.png"
-    alt="The Archive movie poster showing a shadowed figure, a quill and an open book in a dramatic library"
-    style="display:block;width:100%;max-width:700px;height:auto;margin:auto;border-radius:8px;"
-  >
-</section>
-
-    <section class="details">
-      <article class="detail">
-        <h2>Project overview</h2>
-        <p>
-          A fictional movie poster developed as a creative exercise
-          in communicating a film's mood and story visually.
-        </p>
-      </article>
-
-      <article class="detail">
-        <h2>Design focus</h2>
-        <p>
-          Visual hierarchy, typography, composition,
-          contrast and atmosphere.
-        </p>
-      </article>
-
-      <article class="detail">
-        <h2>Deliverable</h2>
-        <p>Movie poster design concept, with the original PSD as source artwork.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Project status</h2>
-        <p>
-          Portfolio page prepared. Original design previews
-          will be added when available.
-        </p>
-      </article>
+    <section class="project-carousel" data-project-carousel aria-label="Digital design projects">
+      <div class="carousel-viewport" tabindex="0" aria-label="Digital projects. Use the arrow keys to change projects.">
+        <div class="carousel-track">
+          <article class="project-slide">
+            <h2>The Archive 2 — Poster Design</h2>
+            <figure class="project-artwork" aria-label="The Archive 2 movie poster">
+              <img src="../assets/the-archive-poster-from-pdf-300dpi.png" alt="The Archive 2 poster showing a shadowed figure, quill and open book in a dramatic library">
+            </figure>
+            <p class="project-description">A dramatic library scene, quill and open book anchor this cinematic poster, with bold title lettering and a moody atmosphere.</p>
+          </article>
+        </div>
+      </div>
+      <div class="carousel-navigation" aria-label="Project navigation">
+        <button class="carousel-arrow" type="button" data-previous aria-label="Previous project">‹</button>
+        <span class="carousel-count" data-count aria-live="polite">01 / 01</span>
+        <button class="carousel-arrow" type="button" data-next aria-label="Next project">›</button>
+      </div>
+      <div class="carousel-dots" data-dots role="group" aria-label="Choose a digital design project"></div>
     </section>
   </main>
 

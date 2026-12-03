@@ -91,70 +91,6 @@
 
     main { padding: 38px 0 70px; }
 
-    .logo-preview {
-      display: grid;
-      min-height: 340px;
-      margin-bottom: 36px;
-      padding: 28px;
-      place-items: center;
-      overflow: hidden;
-      border: 1px dashed var(--blush);
-      border-radius: 14px;
-      background: var(--cream);
-    }
-
-    .logo-preview img {
-      display: block;
-      width: auto;
-      height: min(70vh, 540px);
-      max-width: 100%;
-      object-fit: contain;
-    }
-
-    .details {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .business-card-preview { margin: 36px 0; }
-
-    .business-card-artworks {
-      display: grid;
-      width: 100%;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: center;
-      gap: 24px;
-    }
-
-    .business-card-artworks figure { margin: 0; }
-
-    .business-card-artworks img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 7px;
-    }
-
-    .business-card-artworks figcaption {
-      margin-top: 8px;
-      color: var(--burgundy);
-      font-weight: 800;
-      text-align: center;
-    }
-
-    .detail {
-      padding: 22px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--cream);
-    }
-
-    .detail h2 {
-      margin-top: 0;
-      font-size: 1.15rem;
-    }
-
     footer {
       padding: 24px 0;
       border-top: 1px solid var(--border);
@@ -162,18 +98,9 @@
       font-size: 0.9rem;
     }
 
-    @media (max-width: 600px) {
-      .details { grid-template-columns: 1fr; }
-      .business-card-artworks { grid-template-columns: 1fr; }
-      .hero { padding: 52px 0 36px; }
-      main { padding: 28px 0 52px; }
-      .logo-preview {
-        min-height: 280px;
-        padding: 18px;
-      }
-      .logo-preview img { height: min(68vh, 460px); }
-    }
   </style>
+  <link rel="stylesheet" href="project-carousel.css">
+  <script src="project-carousel.js" defer></script>
 </head>
 <body>
   <header>
@@ -185,82 +112,40 @@
   <section class="hero">
     <div class="container">
       <span class="eyebrow">Logo Design · Brand Identity</span>
-      <h1>Fred's Coffee — Logo Design</h1>
+      <h1>Brand Identity</h1>
       <p class="intro">
-        A coffee-shop logo project presented through the Fred's Coffee logo artwork. The lesson introduces logo types, concept creation and creating a coffee-shop logo in Adobe Illustrator.
+        Logo design and brand collateral created for Fred's Coffee.
       </p>
     </div>
   </section>
 
   <main class="container">
-    <section class="logo-preview" aria-label="Fred's Coffee logo artwork">
-      <img
-        src="../assets/Freds-logo-design.svg"
-        alt="Fred's Coffee logo artwork featuring a crown and the Fred's Coffee name"
-      >
-    </section>
-
-    <section class="details">
-      <article class="detail">
-        <h2>Project overview</h2>
-        <p>The lesson's coffee-shop challenge asks students to create a rough logo concept, identify possible words, icons and colours, and create a coffee-shop logo using Adobe Illustrator. This page presents the supplied Fred's Coffee logo artwork.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Lesson context</h2>
-        <p>The lesson introduces symbol/icon, wordmark, letter mark, combination mark and emblem logo types, and encourages keeping a logo simple. Its coffee-shop examples include a cup or steam, coffee beans and a coffee stain.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Deliverable</h2>
-        <p>Fred's Coffee logo artwork, supplied as a scalable SVG file.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Project asset</h2>
-        <p>The page uses the existing Fred's Coffee logo SVG from the portfolio assets.</p>
-      </article>
-    </section>
-
-    <section class="logo-preview business-card-preview" aria-label="Fred's Coffee business card artwork">
-      <div class="business-card-artworks">
-        <figure>
-          <img
-            src="../assets/freds-coffee-business-card-1.png"
-            alt="Front of the Fred's Coffee business card, featuring the gold crown and Fred's Coffee wordmark"
-          >
-          <figcaption>Front</figcaption>
-        </figure>
-        <figure>
-          <img
-            src="../assets/freds-coffee-business-card-2.png"
-            alt="Back of the Fred's Coffee business card, featuring the logo and business contact details"
-          >
-          <figcaption>Back</figcaption>
-        </figure>
+    <section class="project-carousel" data-project-carousel aria-label="Brand identity projects">
+      <div class="carousel-viewport" tabindex="0" aria-label="Brand identity projects. Use the arrow keys to change projects.">
+        <div class="carousel-track">
+          <article class="project-slide">
+            <h2>Fred's Coffee — Logo Design</h2>
+            <figure class="project-artwork" aria-label="Fred's Coffee logo artwork">
+              <img src="../assets/Freds-logo-design.svg" alt="Fred's Coffee logo artwork featuring a metallic gold crown and classic serif wordmark">
+            </figure>
+            <p class="project-description">A crowned Fred's Coffee wordmark pairs metallic gold details with a classic serif name.</p>
+          </article>
+          <article class="project-slide">
+            <h2>Fred's Coffee — Business Card Design</h2>
+            <figure class="project-artwork project-artwork--cards" aria-label="Front and back of the Fred's Coffee business card">
+              <img src="../assets/freds-coffee-business-card-1.png" alt="Front of the Fred's Coffee business card, featuring the gold crown and Fred's Coffee wordmark" loading="lazy">
+              <img src="../assets/freds-coffee-business-card-2.png" alt="Back of the Fred's Coffee business card, featuring the logo and business contact details" loading="lazy">
+            </figure>
+            <p class="project-description">Two-sided Fred's Coffee cards carry the crowned identity across a gold logo front and a contact-rich reverse.</p>
+          </article>
+        </div>
       </div>
-    </section>
-
-    <section class="details" aria-label="Fred's Coffee business card project information">
-      <article class="detail">
-        <h2>Project overview</h2>
-        <p>The project requires designing a professional business card for Fred's Coffee, using the coffee-shop branding developed in an earlier lesson. The design should communicate the business identity clearly while presenting essential contact information in an attractive and organised layout.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Lesson context</h2>
-        <p>This lesson focuses on business card design, layout, typography and print specifications. Students apply graphic design principles to create a business card that reflects an existing brand identity. Particular attention is given to standard business card dimensions, readability and appropriate font sizes.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Deliverable</h2>
-        <p>A professionally designed, print-ready Fred's Coffee business card, incorporating the coffee shop's logo, brand colours, typography and relevant business contact details.</p>
-      </article>
-
-      <article class="detail">
-        <h2>Project asset</h2>
-        <p>The project uses the existing Fred's Coffee logo artwork developed in Module 1, Lesson 3. The logo is supplied as a scalable SVG file and incorporated into the business card design.</p>
-      </article>
+      <div class="carousel-navigation" aria-label="Project navigation">
+        <button class="carousel-arrow" type="button" data-previous aria-label="Previous project">‹</button>
+        <span class="carousel-count" data-count aria-live="polite">01 / 02</span>
+        <button class="carousel-arrow" type="button" data-next aria-label="Next project">›</button>
+      </div>
+      <div class="carousel-dots" data-dots role="group" aria-label="Choose a brand identity project"></div>
     </section>
   </main>
 
